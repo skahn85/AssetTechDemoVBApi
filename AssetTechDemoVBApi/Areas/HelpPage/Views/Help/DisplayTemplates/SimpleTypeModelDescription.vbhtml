@@ -1,0 +1,3 @@
+@Imports AssetTechDemoVBApi.Areas.HelpPage.ModelDescriptions
+@ModelType SimpleTypeModelDescription
+@Model.Documentation
