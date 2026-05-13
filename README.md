@@ -2,7 +2,7 @@
 
 1. Open SQL Server Management Studio
 2. Create a new database (e.g., AssetTechDemo)
-3. Open the script located in /Database/AssetTechDemo.sql
+3. Open the script located in AssetTechDemo.sql
 4. Run the script to create the Assets table and insert sample data
 5. Update the connection string in Web.config to point to your SQL instance
 
