@@ -48,7 +48,7 @@
 
                 <ul class="navbar-nav">
                     <li class="nav-item">
-                        <a class="nav-link" href="https://github.com/YOURNAME/AssetTechDemo" target="_blank">
+                        <a class="nav-link" href="https://github.com/skahn85/AssetTechDemoVBApi" target="_blank">
                             GitHub
                         </a>
                     </li>
